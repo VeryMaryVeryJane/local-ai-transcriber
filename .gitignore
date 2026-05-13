@@ -1,0 +1,17 @@
+# Security: NEVER upload your token
+.env
+
+# Python junk
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local environment
+venv/
+.venv/
+env/
+
+# Project specific
+test_clip.mp4
+*.txt
